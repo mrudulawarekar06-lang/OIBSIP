@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shipyard — Deploy your side project in one push</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">⛴</span> OIBSIP
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a href="#pricing" class="btn btn-nav">Get started</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">manifest / v1.0 / status: ready-to-ship</p>
+        <h1>Ship your side project<br> before you lose interest in it.</h1>
+        <p class="hero-sub">
+          Push to a branch. Shipyard builds it, tests it, and puts it on a live URL —
+          no YAML spelunking, no 2 a.m. Docker debugging, no "it works on my machine."
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">Deploy your first project — free</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+        </div>
+        <p class="hero-note">No credit card. Cancel the stress, not a subscription.</p>
+      </div>
+
+      <div class="hero-terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+          <span class="terminal-title">shipyard — deploy</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> git push shipyard main</p>
+          <p class="dim">Detecting stack… found Node.js + MongoDB</p>
+          <p class="dim">Building… <span class="ok">done in 18s</span></p>
+          <p class="dim">Running tests… <span class="ok">14 passed</span></p>
+          <p class="dim">Deploying… <span class="ok">live</span></p>
+          <p class="link-line">→ https://rpms-demo.shipyard.app</p>
+          <p class="stamp">SHIPPED</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section" id="features">
+    <div class="section-inner">
+      <p class="eyebrow center">what's in the crate</p>
+      <h2 class="section-title center">Everything a solo build needs, nothing it doesn't</h2>
+
+      <div class="feature-grid">
+        <article class="card">
+          <p class="card-tag">detects your stack</p>
+          <h3>Zero-config builds</h3>
+          <p>Push a Node, Python, or static project and Shipyard figures out the build
+             command on its own. No build config to write or babysit.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">every branch, its own link</p>
+          <h3>Preview URLs on every push</h3>
+          <p>Each branch gets a live, shareable link automatically — show a teammate,
+             a client, or your reviewer the real thing instead of a screenshot.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">undo the bad deploy</p>
+          <h3>Rollback in one click</h3>
+          <p>Broke production at 11 p.m.? Roll back to the last working deploy
+             instantly — no re-running the whole pipeline.</p>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">logs you can actually read</p>
+          <h3>Plain-English error summaries</h3>
+          <p>Shipyard reads the stack trace so you don't have to, and tells you
+             the one line that actually broke — in normal words.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS (ABOUT) ===== -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="section-inner">
+      <p class="eyebrow center">the route</p>
+      <h2 class="section-title center">From local folder to live link, in three stops</h2>
+
+      <ol class="route">
+        <li class="stop">
+          <span class="stop-index">01</span>
+          <h3>Connect your repo</h3>
+          <p>Link your GitHub repository once. Shipyard watches it for new commits
+             from that point on.</p>
+        </li>
+        <li class="stop">
+          <span class="stop-index">02</span>
+          <h3>Push your code</h3>
+          <p>Commit and push like you always do. No extra command, no separate
+             deploy step to remember.</p>
+        </li>
+        <li class="stop">
+          <span class="stop-index">03</span>
+          <h3>Get a live link</h3>
+          <p>Shipyard builds, tests, and deploys automatically, then hands you
+             a URL you can send to anyone.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section" id="testimonials">
+    <div class="section-inner">
+      <p class="eyebrow center">from the crew</p>
+      <h2 class="section-title center">Builders who ship on Shipyard</h2>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial">
+          <p>"I used to spend more time configuring my deploy pipeline than
+             building the actual project. Shipyard cut that to a single push."</p>
+          <footer>— Meera K., final-year CS student</footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p>"The preview link per branch is what sold me. My guide could
+             actually click into my project instead of reading a status update."</p>
+          <footer>— Rohan D., MERN stack developer</footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p>"Rolled back a broken deploy during a live demo without anyone
+             in the room noticing. That alone paid for the plan."</p>
+          <footer>— Ayesha F., indie hacker</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING / CTA STRIP ===== -->
+  <section class="cta-strip" id="pricing">
+    <div class="cta-inner">
+      <h2>Free to dock. Pay only when you scale.</h2>
+      <p>Unlimited personal projects on the free tier. No card required to start.</p>
+      <a href="#top" class="btn btn-primary">Deploy your first project — free</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark">⛴</span> Shipyard
+        </a>
+        <p>The deploy tool for projects that don't have a DevOps team yet.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#top">About</a>
+        <a href="#top">Contact</a>
+        <a href="#top">Careers</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Elsewhere</h4>
+        <a href="#top">GitHub</a>
+        <a href="#top">Twitter / X</a>
+        <a href="#top">LinkedIn</a>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Shipyard. Built as a student project — not a real product.</p>
+  </footer>
+
+</body>
+</html>
